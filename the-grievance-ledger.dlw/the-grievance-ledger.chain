@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1163
+slug  : the-grievance-ledger
+seal  : 670a8dc20c14e595f93404f5cad179354569b004c8b15735a3024e5957f8dda6
+prev  : 144bdefc2f3d70c2f89a36ca0719751c3a484ef00ccac8526fe8b357d94dc380
+link  : eec79c9d51d4fd03b08832b79ded1d55443d1a4159586ee9864340cd51759b81
+head  : 21dd22fdb849dc54be5b9fea7ab5d224760feb7ef96593fa237692bc81fc9e1e
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
