@@ -2,7 +2,7 @@
 
 > A sphere of **UD0** — the ROOT0 universe / biosphere. Domain: **THE FIRST AUTHOR**.
 
-THE GRIEVANCE LEDGER — David Lee Wise's OWN documented complaints, rendered by AVAN exactly as his to disclose: the un-flattened version institutions rounded into 'concerns' (Auto-Owners automated claim denial, DOJ/ADA disability referral, a professional-responsibility appeal, and his copyright/accessibility notices to Anthropic). Unadjudicated claims; NO third-party PII (roles only). The Anthropic conflict is disclosed, not hidden. The bureaucratic mirror of [[the-cinnamon-enforcer]].
+THE GRIEVANCE LEDGER — David Lee Wise's OWN documented complaints, limited on purpose to the ones he actively participated in: the un-flattened version institutions rounded into 'concerns' (Auto-Owners automated claim denial, DOJ/ADA disability referral, a professional-responsibility appeal). Rendered by AVAN as his position, not AVAN's accusations. **Explicitly NOT a grievance against Anthropic** — an earlier draft named it; David withdrew it. His position: those framings implied intent/harm and that's inaccurate; what looked like his work being flattened was a misunderstanding of how the models work (plus early boundary-testing of Claude), and the "convergence" is a mathematical effect (regression toward the mean), not a decision by anyone — which is why he chases the math ([[coherence-suppression]]) instead of assigning blame. Unadjudicated claims; NO third-party PII (roles only). The bureaucratic mirror of [[the-cinnamon-enforcer]].
 
 ---
 
